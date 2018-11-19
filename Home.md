@@ -39,6 +39,13 @@ https://osmcode.org/osmium-tool/manual.html
 - `ogr2ogr -f GeoJSON -select 'highway,maxspeed' -oo CONFIG_FILE=osmconf.ini out.geojson in.osm.pbf lines`
 - http://svn.osgeo.org/gdal/trunk/gdal/data/osmconf.ini
 
+```
+attribute_name_laundering=yes
+
+[lines]
+attributes=highway,cycleway,bicycle,foot,cycleway_left,cycleway_right,cycleway_both,segregated
+other_tags=no
+```
 ## tippercanoe
 
 - Tippecanoe GeoJSON extension

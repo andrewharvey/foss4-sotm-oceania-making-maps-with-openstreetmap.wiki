@@ -38,6 +38,7 @@ https://osmcode.org/osmium-tool/manual.html
 ## ogr2ogr
 - `ogr2ogr -f GeoJSON -select 'highway,maxspeed' -oo CONFIG_FILE=osmconf.ini out.geojson in.osm.pbf lines`
 - http://svn.osgeo.org/gdal/trunk/gdal/data/osmconf.ini
+- `> ogr2ogr -f GeoJSON -select 'highway,cycleway' -where "cycleway != 'no'" -oo CONFIG_FILE=osmconf.ini cycle.geojson cycle.osm.pbf lines`
 
 ```
 attribute_name_laundering=yes

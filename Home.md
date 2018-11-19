@@ -8,9 +8,9 @@
 - https://taginfo.openstreetmap.org
 
 # Editing
-- street level and aerial imagery
-- id
-- josm
+- street level and aerial imagery - [Mapillary](https://mapillary.com/app)
+- iD
+- [JOSM](https://josm.openstreetmap.de/)
 
 # Extracting data
 ## Downloads
@@ -29,8 +29,14 @@ https://overpass-turbo.eu/
 
 https://osmcode.org/osmium-tool/manual.html
 
+- osmium extract
+- `osmium tags-filter in.osm.pbf w/highway=residential,service -o out.osm.pbf`
+
 # Processing
 ## ogr2ogr
+- `ogr2ogr -f GeoJSON -select 'highway,maxspeed' -oo CONFIG_FILE=osmconf.ini out.geojson in.osm.pbf lines`
+- http://svn.osgeo.org/gdal/trunk/gdal/data/osmconf.ini
+
 ## tippercanoe
 
 - Tippecanoe GeoJSON extension

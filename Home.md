@@ -50,6 +50,7 @@ other_tags=no
 ```
 ## tippercanoe
 
+- https://github.com/mapbox/tippecanoe
 - Tippecanoe GeoJSON extension
 - `-L layer:file.geojson`
 

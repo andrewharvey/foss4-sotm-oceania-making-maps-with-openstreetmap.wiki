@@ -53,6 +53,7 @@ other_tags=no
 - https://github.com/mapbox/tippecanoe
 - Tippecanoe GeoJSON extension
 - `-L layer:file.geojson`
+- https://github.com/mapbox/mbview
 
 # Making your map
 - Mapbox Studio to design your style json https://www.mapbox.com/studio

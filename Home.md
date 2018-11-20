@@ -33,6 +33,7 @@ https://osmcode.org/osmium-tool/manual.html
 
 - osmium extract
 - `osmium tags-filter in.osm.pbf w/highway=residential,service -o out.osm.pbf`
+- `osmium tags-filter australia-latest.osm.pbf w/highway=cycleway w/cycleway -o cycle.osm.pbf`
 
 # Processing
 ## ogr2ogr
